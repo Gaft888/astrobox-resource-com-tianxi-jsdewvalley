@@ -1,0 +1,63 @@
+{
+  "item": {
+    "id": "com.tianxi.jsdewvalley",
+    "restype": "quick_app",
+    "name": "腕上农场",
+    "description": "像素风农场养成小游戏：种菜、钓鱼、养畜、商店交易，支持小米手环 9 / 10 / 11 全系列，自带存档",
+    "preview": [
+      "media/04_预览_游戏世界.png",
+      "media/05_预览_商店购买.png",
+      "media/06_预览_商店出售.png",
+      "media/07_预览_Pro成就.png"
+    ],
+    "icon": "media/01_图标_576x576.webp",
+    "cover": "media/08_封面_商城风格_1200x800.png",
+    "author": [
+      {
+        "name": "Gaft",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上农场_标准版_212x520_v2.0.0.rpk",
+      "versionCode": 42
+    },
+    "xmb9p": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上农场_Pro版_336x480_v2.0.0.rpk",
+      "versionCode": 42
+    },
+    "xmb10": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上农场_标准版_212x520_v2.0.0.rpk",
+      "versionCode": 42
+    },
+    "xmb11nfc": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上农场_标准版_212x520_v2.0.0.rpk",
+      "versionCode": 42
+    },
+    "xmb11": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上农场_标准版_212x520_v2.0.0.rpk",
+      "versionCode": 42
+    },
+    "xmb10p": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上农场_Pro版_336x480_v2.0.0.rpk",
+      "versionCode": 42
+    },
+    "xmb10nfc": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上农场_标准版_212x520_v2.0.0.rpk",
+      "versionCode": 42
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
